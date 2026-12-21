@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inspired discipline · Land Logs 002 · Landynamics LLC</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Landynamics Display";src:url("LandynamicsDisplay-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{
+  color-scheme:dark;
+  --black:#0B0B0A;--mars:#151514;--line:#2A2A27;--sage:#8E957A;--bone:#ECE6D6;--orange:#E2611C;--paper:#EFE8D8;
+  --display:"Landynamics Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --gut:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{background:var(--black)}
+body{margin:0;background:var(--black);color:var(--bone);font:18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.01em;line-height:1.04;margin:0;text-wrap:balance}
+p{margin:0}
+.eyebrow{font:500 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--sage);margin:0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px var(--gut);border-bottom:1px solid var(--line)}
+.bar img{height:15px}
+.bar span{font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+.draft{background:var(--mars);border-bottom:1px solid var(--line);padding:12px var(--gut);font-size:13px;color:var(--sage);letter-spacing:.04em}
+.draft b{color:var(--bone);font-weight:500}
+
+.hero{background:#10110f;color:var(--bone);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='48' viewBox='0 0 27.71 48' preserveAspectRatio='none'%3E%3Cpath d='M13.86 0L27.71 8v16L13.86 32 0 24V8zM13.86 32v16' fill='none' stroke='%23ECE6D6' stroke-width='1'/%3E%3C/svg%3E");opacity:.07;-webkit-mask-image:linear-gradient(160deg,transparent 46%,#000 100%);mask-image:linear-gradient(160deg,transparent 46%,#000 100%);pointer-events:none}
+.hero .in{position:relative}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(36px,6vw,84px) var(--gut);max-width:1400px;margin:0 auto}
+.hero figure{margin:0;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.hero figure img{width:100%;height:auto;border:1px solid var(--line)}
+.hero .eyebrow{color:var(--sage);display:flex;gap:14px;align-items:center}
+.hero .eyebrow::before{content:"";width:44px;height:4px;background:var(--orange)}
+.hero .ja{font-weight:900;font-size:clamp(30px,5.2vw,78px);line-height:1.05;letter-spacing:.02em;margin-top:26px}
+.hero h1{font-size:clamp(40px,6.2vw,92px);margin-top:14px;color:var(--bone)}
+.hero .dek{margin-top:26px;font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:#cfc9ba;max-width:34ch}
+.hero .meta{margin-top:34px;padding-top:18px;border-top:4px solid var(--bone);display:flex;gap:28px;flex-wrap:wrap;font:500 12px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.hero .cap{margin-top:14px;font:500 11px/1.5 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--sage)}
+.hot{background:var(--orange);color:#fff;padding:0 .16em}
+@media (max-width:860px){.hero .in{grid-template-columns:1fr}.hero figure{max-width:440px;transform:none}}
+.tag{display:block;width:clamp(200px,40%,300px);height:auto;margin:clamp(48px,7vw,84px) 0 0 -8px}
+article h2.after-tag{margin-top:18px}
+footer img.gtag{height:72px;opacity:1}
+.src{margin-top:clamp(40px,6vw,64px);padding-top:18px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--sage)}
+.src ul{margin:10px 0 0;padding-left:18px}
+.src li{margin-top:4px}
+.src a{color:var(--bone)}
+
+article{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,64px) var(--gut) clamp(64px,9vw,120px)}
+article>p{margin-top:1.15em;color:#d9d3c4}
+article>p.lead{font-size:clamp(20px,2vw,24px);line-height:1.5;color:var(--bone);margin-top:0}
+article h2{font-size:clamp(26px,3.4vw,40px);margin-top:clamp(48px,7vw,84px)}
+.pt{margin-top:clamp(36px,5vw,56px);padding-top:22px;border-top:1px solid var(--line);display:grid;grid-template-columns:64px 1fr;gap:6px 20px}
+.pt>*{grid-column:2}
+.pt .n{font:700 34px/1 var(--display);color:var(--sage);grid-column:1;grid-row:1/span 4}
+.pt .who{font:500 12px/1.4 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--sage)}
+.pt h3{font-size:clamp(22px,2.6vw,30px);margin-top:4px}
+.pt p{margin-top:12px;color:#d9d3c4}
+.pt p.us{margin-top:14px;padding-left:16px;border-left:2px solid var(--orange);color:var(--bone)}
+.pt p.us b{font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--sage);display:block;margin-bottom:6px}
+@media (max-width:560px){.pt{grid-template-columns:1fr}.pt>*,.pt .n{grid-column:1;grid-row:auto}}
+.jp{margin-top:clamp(48px,7vw,84px);background:var(--mars);color:var(--bone);border-left:4px solid var(--orange)!important;padding:clamp(26px,4vw,48px);border:1px solid var(--line)}
+.jp .eyebrow{color:var(--sage)}
+.jp h2{margin-top:16px;color:var(--bone)}
+.jp p{margin-top:1em;color:#d9d3c4}
+.jp .ja{font-size:clamp(22px,3vw,34px);font-weight:700;letter-spacing:.06em;margin-top:22px}
+.note{margin-top:clamp(40px,6vw,64px);padding-top:18px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--sage)}
+.paint{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line);margin:clamp(24px,4vw,40px) 0}
+.paint figure{margin:0;position:relative;background:#000}
+.paint img{display:block;width:100%;height:auto}
+.paint figure{background:var(--mars)}
+.paint figcaption{padding:12px 14px;font:500 11px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--bone)}
+@media (max-width:640px){.paint{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:28px var(--gut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--sage)}
+footer img{height:26px;opacity:.9}
+</style>
+</head>
+<body>
+<header class="bar"><img src="logo/wordmark-bone.svg" alt="Landynamics"><span>Land Logs · 002</span></header>
+<div class="draft"><a href="/#notes" style="color:inherit">&larr; Back to Landynamics</a></div>
+
+<section class="hero"><div class="in">
+  <div>
+    <p class="eyebrow">Land Logs · Issue 002 · Design</p>
+    <p class="ja" lang="ja">引き算のデザイン</p>
+    <h1>Inspired <span class="hot">discipline.</span></h1>
+    <p class="dek">Five design habits we took from builders across the Five Eyes nations, and one we took from Japan: design by subtraction.</p>
+    <div class="meta"><span>Landynamics</span><span>6 minute read</span><span>Pre-prototype</span></div>
+  </div>
+  <div>
+    <figure><img src="img/cover-002.jpg" width="1200" height="1800" alt="Cover painting. A bonsai being pruned on a dark bench under one lamp, shears and fresh cuttings beside it, and a Sugar Glider in its green shell behind."></figure>
+    <p class="cap">Cover · concept painting. The radio on the cloth is the part we took out.</p>
+  </div>
+</div></section>
+
+<article>
+  <p class="lead">Sugar Swarm is still on paper. Before we cut a single part, we went looking for the habits that make small hardware companies in allied countries so quick, and wrote down the ones worth copying.</p>
+  <p>The Five Eyes are the United States, the United Kingdom, Canada, Australia and New Zealand. Their best young builders do not share a look. They share a way of deciding what a product is for, and of leaving the rest out. Here is what we kept.</p>
+
+  <div class="pt"><span class="n">01</span><span class="who">United States · Anduril</span>
+    <h3>One software layer under everything.</h3>
+    <p>Anduril builds very different machines, and the same software runs beneath all of them. A new product arrives already speaking to the old ones.</p>
+    <p class="us"><b>What we took</b>The Burr, the Glider, the Den and the command module are designed as one system with one record format. Nothing gets its own special cable or its own special file.</p></div>
+
+  <div class="pt"><span class="n">02</span><span class="who">Australia · SYPAQ</span>
+    <h3>Make the airframe the cheap part.</h3>
+    <p>SYPAQ's Corvo delivery drone ships flat and is folded together from waxed board. The airframe is treated as packaging for the job, not as the product.</p>
+    <p class="us"><b>What we took</b>The Sugar Glider is a plain carbon plate frame with a printed shell that clips on. If a shell is lost or the terrain changes, you fit another.</p></div>
+
+  <div class="pt"><span class="n">03</span><span class="who">Canada · Teledyne FLIR</span>
+    <h3>Swap the payload, keep the aircraft.</h3>
+    <p>The SkyRanger, built in Ontario, is known for carrying different sensor payloads on one airframe. The operator changes the mission without changing the machine.</p>
+    <p class="us"><b>What we took</b>The Burr and the Glider are designed around as many shared parts as we can manage, so the ground unit and the air unit are built and repaired the same way.</p></div>
+
+  <div class="pt"><span class="n">04</span><span class="who">New Zealand · Rocket Lab</span>
+    <h3>Print the hard part.</h3>
+    <p>Rocket Lab printed the main parts of its Rutherford engine instead of machining them, which let a small team build something only large companies had built before.</p>
+    <p class="us"><b>What we took</b>Every shell, cradle and bracket in Sugar Swarm is drawn to be printed, so the second unit costs days, not months.</p></div>
+
+  <div class="pt"><span class="n">05</span><span class="who">United Kingdom · Malloy Aeronautics, now part of BAE Systems</span>
+    <h3>One job, done plainly.</h3>
+    <p>Malloy's T-series heavy-lift drones do not try to be everything. They carry weight from one place to another, and every design choice serves that.</p>
+    <p class="us"><b>What we took</b>Sugar Swarm does one thing. It measures where our own signals begin to degrade, and brings that record home.</p></div>
+
+  <div class="jp">
+    <p class="eyebrow">And one from Japan · Sony</p>
+    <h2>Take things away until it works.</h2>
+    <p class="ja">引き算のデザイン</p>
+    <p>Japan is not one of the Five Eyes, and the lesson we borrowed there is older than any of the companies above. In 1979 Sony took a small cassette recorder, removed the recording function and the speaker, and added a pair of light headphones. What was left did one thing, fit in a pocket, and became the Walkman.</p>
+    <p>The phrase above reads "design by subtraction". It is the habit we lean on most. The Sugar Glider began as an ordinary small drone, and the most important design decision was what we removed: the radio. With GPS off and no transmitter on board, there is nothing to jam and nothing to hear. What is left flies the route, reads each Burr by light, and comes home.</p>
+  </div>
+
+  <img class="tag" src="logo/sugar-swarm-graffiti-above-bone.png" width="1200" height="972" alt="Sugar Swarm, hand-painted graffiti logo">
+  <h2 class="after-tag">A painted house style.</h2>
+  <p>We decided to draw the product instead of photographing it. Low camera, long raking shadows, thick brushwork, our orange used once and loudly, and the name written on the wall in a hurry. The plants are the ones the brand is built from: fern, moss and thorn. No people appear in these paintings, though one animal does.</p>
+  <div class="paint">
+    <figure><img src="img/paint-glider-v2.jpg" width="1248" height="1872" alt="A painted study of the Sugar Glider drone facing the viewer on an orange concrete block, with a real sugar glider resting its paws on the shell to inspect it. Ferns, moss and a thorned stem grow around the block, and the words Sugar Swarm are brushed in orange on the wall behind."><figcaption>Sugar Glider Mark 1, inspected</figcaption></figure>
+    <figure><img src="img/paint-burr-v4.jpg" width="1248" height="1872" alt="A painting of a Burr ground sensor standing straight upright on a flat rock between ferns and a mossy boulder in a forest at dusk. A single thin orange line of light runs from the sensor on its top up to a Sugar Glider that is only a small dark silhouette high in the sky."><figcaption>Burr hands its record up by light. Nothing on the air</figcaption></figure>
+  </div>
+
+  <h2>Why the cover.</h2>
+  <p>The cover is a bonsai being pruned, because a bonsai is a tree made by cutting. The shears are open and the cuttings are still on the bench. The Glider waits behind it, out of focus, because it is being made the same way: by deciding what to take off.</p>
+  <p>The Japanese title reads "design by subtraction". The line down the side reads "Rather than add, take away."</p>
+
+  <div class="src"><b>Sources for the company facts</b>
+    <ul>
+      <li><a href="https://www.defensenews.com/industry/2023/05/03/anduril-unveils-software-to-manage-hordes-of-drones/">Defense News on Anduril's Lattice software</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sypaq_Corvo_Precision_Payload_Delivery_System">SYPAQ Corvo Precision Payload Delivery System</a> and <a href="https://dronelife.com/2023/06/28/the-flatpack-disposable-drone-providing-autonomous-delivery-to-battlefields-across-the-globe/">DroneLife on the flat-pack drone</a></li>
+      <li><a href="https://defense.flir.com/defense-products/skyranger-r70/">Teledyne FLIR SkyRanger R70</a></li>
+      <li><a href="https://www.technologyreview.com/2019/06/19/134877/rocket-lab-the-small-firm-that-launched-the-3d-printed-space-revolution/">MIT Technology Review on Rocket Lab's printed engine</a> and <a href="https://airandspace.si.edu/collection-objects/engine-rutherford-rocket-lab/nasm_A20220292000">the Rutherford engine at the Smithsonian</a></li>
+      <li><a href="https://www.baesystems.com/en-uk/product/t-series">BAE Systems T-series heavy-lift uncrewed air systems</a> and <a href="https://www.shephardmedia.com/news/uv-online/bae-systems-buys-malloy-heavy-lift-drone-company">Shephard on BAE buying Malloy</a></li>
+      <li><a href="https://si.edu/object/nmah_714276">Sony TPS-L2 Walkman at the Smithsonian</a> and <a href="https://walkmancentral.com/products/tps-l2">Walkman Central on the TPS-L2</a></li>
+    </ul>
+  </div>
+
+  <p class="note">Sugar Swarm is a pre-prototype concept. The cover and paintings were made for Landynamics. Company names are used only to credit design ideas. No partnership or endorsement is implied.</p>
+</article>
+
+<footer><img src="logo/skull-bone.svg" alt=""><img class="gtag" src="logo/sugar-swarm-graffiti-above-bone.png" alt="Sugar Swarm"><span>Landynamics™ · Land Logs 002</span></footer>
+</body>
+</html>
